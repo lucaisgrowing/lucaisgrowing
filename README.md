@@ -1,6 +1,6 @@
 <div align="left">
 
-### Hi, I'm Luca 👋
+### Hi, I'm Luca's papa 👋
 
 Indie builder crafting **lightweight native desktop apps (macOS & Windows)**, **AI agent tools**, and **local-first browser utilities**.
 
