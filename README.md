@@ -13,26 +13,26 @@ Indie builder crafting **lightweight native desktop apps (macOS & Windows)**, **
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/lucaisgrowing/muse-switcher">Muse Switcher</a></b> · <a href="https://lucaisgrowing.github.io/muse-switcher/">Website</a><br/>
-      Ultra-light native macOS & Windows client for Meta Muse (<code>muse.ai</code>) — isolated multi-account switching, live quota handoff, E2EE mobile sync, group chat & SKILL/MCP management.<br/>
-      <sub><code>Swift</code> · <code>Rust / Tauri</code> · <code>TypeScript</code></sub>
+      <b><a href="https://github.com/lucaisgrowing/tokens-menubar">tokens-menubar</a></b> · <a href="https://lucaisgrowing.github.io/tokens-menubar/">Website</a><br/>
+      Native macOS menu bar readout for <code>tokens.ci</code> AI coding token usage — today's tokens &amp; leaderboard rank at a glance.<br/>
+      <sub><code>Swift</code> · <code>macOS</code></sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/lucaisgrowing/tokens-menubar">tokens-menubar</a></b> · <a href="https://lucaisgrowing.github.io/tokens-menubar/">Website</a><br/>
-      Native macOS menu bar readout for <code>tokens.ci</code> AI coding token usage — today's tokens & leaderboard rank at a glance.<br/>
+      <b><a href="https://github.com/lucaisgrowing/QuotaBar">QuotaBar</a></b><br/>
+      Open-source macOS menu bar app to track multi-account AI quotas and reset timers (Antigravity, Claude, OpenAI).<br/>
       <sub><code>Swift</code> · <code>macOS</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <b><a href="https://github.com/lucaisgrowing/muse-switcher">Muse Switcher</a></b> · <a href="https://museswitcher.org/">Website</a><br/>
+      Ultra-light native macOS, Windows &amp; Android client for Meta Muse (<code>muse.ai</code>) — isolated multi-account switching, batch pipeline, live quota handoff, E2EE mobile sync, group chat &amp; SKILL/MCP management.<br/>
+      <sub><code>Swift</code> · <code>Rust / Tauri</code> · <code>Kotlin</code> · <code>TypeScript</code></sub>
+    </td>
+    <td width="50%" valign="top">
       <b><a href="https://github.com/lucaisgrowing/followfree-x">followfree-x</a></b><br/>
       Offline Chrome extension for X — one-click unfollow non-followers, follow back, and keyword-based audience growth.<br/>
       <sub><code>JavaScript</code> · <code>Chrome Extension</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/lucaisgrowing/claymation-video-skill">claymation-video-skill</a></b><br/>
-      Universal Agent Skill for style-consistent stop-motion claymation explainer videos with Fish Audio TTS & FFmpeg assembly.<br/>
-      <sub><code>Python</code> · <code>Agent Skill</code></sub>
     </td>
   </tr>
 </table>
@@ -49,4 +49,4 @@ Indie builder crafting **lightweight native desktop apps (macOS & Windows)**, **
 
 ---
 
-**Focus** · Native macOS & Windows Clients (`Swift`, `Tauri`, `Rust`) · AI Agent Workflows (`SKILL.md`, `MCP`) · Local-first Extensions (`TypeScript`, `Python`)
+**Focus** · Native macOS &amp; Windows Clients (`Swift`, `Tauri`, `Rust`) · AI Agent Workflows (`SKILL.md`, `MCP`) · Local-first Extensions (`TypeScript`, `Python`)
